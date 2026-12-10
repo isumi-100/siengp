@@ -12,14 +12,14 @@ const ookayamaMonitors = [
   { name: '大岡山体育館', size: '58インチ(1366×768)', imgSrc: ookayamaTaiikukan },
   { name: '大岡山図書館', size: '58インチ(1366×768)', imgSrc: ookayamaLibrary },
   { name: '大岡山第二食堂', size: '58インチ(1366×768)', imgSrc: ookayamaShokudo },
-  { name: 'コミュニティ・ワークラウンジ', size: '55インチ(1209×680)', imgSrc: communityLounge },
+  { name: 'Taki Plaza 地下2階', size: '55インチ(1209×680)', imgSrc: communityLounge },
 ];
 
 const suzukakedaiMonitors = [
-  { name: 'すずかけ台B1棟', size: '58インチ(1463×838)', imgSrc: suzukakedaiB1 },
+  { name: 'B1棟', size: '58インチ(1463×838)', imgSrc: suzukakedaiB1 },
   { name: 'すずかけ台図書館', size: '58インチ(1463×838)', imgSrc: suzukakedaiLibrary },
-  { name: 'すずかけ台食堂', size: '58インチ(1463×838)', imgSrc: suzukakedaiShokudo1 },
-  { name: 'すずかけ台食堂', size: '58インチ(1366×768)', imgSrc: suzukakedaiShokudo2 },
+  { name: 'すずかけ台食堂(横浜)', size: '58インチ(1463×838)', imgSrc: suzukakedaiShokudo1 },
+  { name: 'すずかけ台食堂(横浜)', size: '58インチ(1366×768)', imgSrc: suzukakedaiShokudo2 },
 ];
 </script>
 
@@ -51,9 +51,9 @@ const suzukakedaiMonitors = [
         大岡山図書館　8：45～20：00<br />
         大岡山第二食堂　11：00～20：00<br />
         大岡山体育館　9：00～20：00<br />
-        コミュニティ・ワークラウンジ　9：00～20：00
+        Taki Plaza 地下2階　9：00～20：00
       </p>
-      <h5>すずかけ台キャンパス</h5>
+      <h5>横浜キャンパス</h5>
       <div class="display_images">
         <div v-for="monitor in suzukakedaiMonitors" :key="monitor.name" class="display_image">
           <p>{{ monitor.name }}</p>
@@ -62,9 +62,9 @@ const suzukakedaiMonitors = [
         </div>
       </div>
       <p>
-        すずかけ台B1棟　9：00～20：00
+        B1棟　9：00～20：00
         <br />すずかけ台図書館　8：45～20：00
-        <br />すずかけ台食堂　11：00～20：00
+        <br />すずかけ台食堂(横浜)　11：00～20：00
       </p>
     </div>
     <div class="item">

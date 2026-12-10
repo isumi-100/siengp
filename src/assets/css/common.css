@@ -30,7 +30,7 @@ a {
   display: inline-block;
   text-decoration: none;
   transition: 0.5s;
-  z-index: 5100;
+  z-index: auto;
   position: relative;
 }
 .small {

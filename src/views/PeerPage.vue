@@ -44,7 +44,7 @@ open_in_new
     <template #details>
       <h3>◇メンバー構成</h3>
       <p>
-        19名(学士10名、修士7名、博士2名)<br />※毎年12月～1月に募集があります。詳細は、<a
+        22名（学士課程13名、修士課程7名、博士後期課程2名）<br />※毎年12月～1月に募集があります。詳細は、<a
           href="https://www.titech.ac.jp/student-support/students/extracurricular/jobs-campus/peersupporter"
           >ピアサポーター募集ページ（大学HP）<span class="material-symbols-outlined open_in_new_icon">
 open_in_new

@@ -16,6 +16,7 @@ import StuSurv20250609 from './views/news/StuSurv20250609.vue';
 import Vg20250602 from './views/news/Vg20250602.vue';
 import Vg20250702 from './views/news/Vg20250702.vue';
 import Vg20251003 from './views/news/Vg20251003.vue';
+import KeishozokuSoudan20261210 from './views/news/KeishozokuSoudan20261210.vue';
 
 const routes = [
     { path: '/', component: TopPage, alias: '/index.html' },
@@ -34,6 +35,7 @@ const routes = [
   { path: '/news/stu-surv-20250609', component: StuSurv20250609 },
   { path: '/news/vg-20250602', component: Vg20250602 },
   { path: '/news/vg-20251003', component: Vg20251003 },
+  { path: '/news/keishozoku-soudan-20261210', component: KeishozokuSoudan20261210 },
   { path: '/member', component: MemberPage },
 ];
 
