@@ -54,7 +54,7 @@ export const newsItems = [
     date: '2026/12/10',
     category: 'ピアサポーター',
     title: '「秋の大学生活なんでも相談会」開催報告',
-    content: 'ピアサポーターが、「先輩学生による相談会」を開催しました。',
+    content: 'ピアサポーターが、「秋の大学生活なんでも相談会」を開催しました。',
     linkText: '詳細を見る >',
     isExternal: true,
     link: "https://www.titech.ac.jp/student-support/pdf/c19deb49c9f473a98337b6e9e2abdf32.pdf",

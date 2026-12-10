@@ -11,7 +11,6 @@ import slide5 from '../assets/images/studentsurvey/meeting.png';
 
 
 const slides = [
-  { imgSrc: slide1, altText: '学勢調査2026 7/7まで！', caption: '学勢調査2026 7/7まで！' },
   { imgSrc: slide2, altText: '提言書の内容についての意見交換', caption: '提言書の内容についての意見交換' },
   { imgSrc: slide3, altText: '学勢調査2024 提言書奉呈式', caption: '学勢調査2024 提言書奉呈式' },
   { imgSrc: slide4, altText: '学勢調査2024提言書表紙', caption: '学勢調査2024提言書表紙' },
@@ -51,21 +50,7 @@ const pageData = {
         をご確認ください。
       </p>
       <h3>◇メンバー構成</h3>
-      <p>10名程度(2025.4現在)</p>
-      <h3>◇学生スタッフ募集</h3>
-      <p>
-        学勢調査2026実施に向け、現在設問検討中です。<br />
-        学年問わず募集しています！<br />
-        下記の申込書に必要事項をご記入の上、<a
-          href="https://docs.google.com/forms/d/e/1FAIpQLSd89pmP_DgFuZaGS4RXO5h2BPOVJ4cpQDsYeHnI4RwB9pKBRQ/viewform"
-          >応募フォーム</a
-        >か、下記のメールからご応募ください。<br />
-        申込書(<a href="https://www.siengp.titech.ac.jp/gakuseichousa/assets/file/application2025.docx">Word版</a>、<a href="https://www.siengp.titech.ac.jp/gakuseichousa/assets/file/application2025.pdf"
-          >PDF版</a
-        >)<br />
-        Email: studentsurvey＠ssc.isct.ac.jp<br />
-        （メール送信の際には〔＠〕を@に変更して下さい。）<br />
-      </p>
+      <p>13名（2026.12現在）</p>
       <h3>◇学勢調査HP・SNS</h3>
       <ul>
         <li>
