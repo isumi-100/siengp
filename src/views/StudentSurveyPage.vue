@@ -32,12 +32,6 @@ const pageData = {
     </template>
     <template #details>
       <p>
-        <b>7/7まで、学勢調査2026が実施中です！</b><br />
-        教務webシステムのアンケート欄から回答できるので、ご協力をお願いします。<br />
-        <i>願わなければ、叶いません</i><br />
-        みなさんの意見をぜひお寄せください。お待ちしています！
-      </p>
-      <p>
         学勢調査2024提言書は<a
           href="https://www.siengp.titech.ac.jp/gakuseichousa/2024/teigensho/index.html"
           >こちら</a
@@ -51,6 +45,7 @@ const pageData = {
       </p>
       <h3>◇メンバー構成</h3>
       <p>13名（2026.12現在）</p>
+
       <h3>◇学勢調査HP・SNS</h3>
       <ul>
         <li>
