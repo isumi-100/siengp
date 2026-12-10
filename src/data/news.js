@@ -7,8 +7,58 @@ import mirai6Guideline from '../assets/files/news/mirai/application-guideline.pd
 import mirai6Guidelineen from '../assets/files/news/mirai/en_application-guideline.pdf';
 import mirai6ApplicationPdf from '../assets/files/news/mirai/applicationform.pdf';
 import mirai6ApplicationWord from '../assets/files/news/mirai/applicationform.docx?url';
+import peerGuideline from '../assets/files/news/peer_2026_about.pdf';
+import peerApplicationPdf from '../assets/files/news/peer_2026_apply.pdf';
+import peerApplicationWord from '../assets/files/news/peer_2026_apply.docx?url';
 
 export const newsItems = [
+    {
+    date: '2026/12/10',
+    category: '',
+    title: '第20回学生応援フォーラム　2027年3月17日(水)に開催します',
+    content: '詳細は後日あらためてお知らせします。',
+  },
+  {
+    date: '2026/12/10',
+    category: 'ピアサポーター',
+    title: '「系所属相談」開催のお知らせ',
+    content: '系所属や学生生活について、ピアサポーターに相談できます。対面相談会と個別相談を実施します。',
+    linkText: '詳細を見る >',
+    isExternal: false,
+    link: '/news/keishozoku-soudan-20261210',
+  },
+  {
+    date: '2026/12/10',
+    category: 'ピアサポーター',
+    title: '令和9年度ピアサポーター募集開始',
+    content: '応募〆切：2027年1月7日（木）',
+    linkText: '詳細を見る >',
+    files: [
+      {
+        text: '募集要項（PDF）',
+        url: peerGuideline,
+      },
+      {
+        text: '申込書（PDF）',
+        url: peerApplicationPdf,
+      },
+      {
+        text: '申込書（Word）',
+        url: peerApplicationWord,
+      },
+    ],
+    isExternal: true,
+    link: "https://www.isct.ac.jp/ja/news/yjq73oeg59yz",
+  },
+  {
+    date: '2026/12/10',
+    category: 'ピアサポーター',
+    title: '「秋の大学生活なんでも相談会」開催報告',
+    content: 'ピアサポーターが、「先輩学生による相談会」を開催しました。',
+    linkText: '詳細を見る >',
+    isExternal: true,
+    link: "https://www.titech.ac.jp/student-support/pdf/c19deb49c9f473a98337b6e9e2abdf32.pdf",
+  },
   {
     date: '2026/9/9',
     category: 'ピアサポーター',
